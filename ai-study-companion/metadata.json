@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Companion",
+  "description": "Smart RAG Study Companion powered by Gemini featuring document indexing, interactive quizzes, study planner, project mentor, and career counselor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
